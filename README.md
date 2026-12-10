@@ -11,4 +11,4 @@ This is my GitHub Repository of PPS Self Learning Activity. This repository cont
   - Githun link: https://github.com/kunalpatil5769
 
 ## Repository Structure
-  -assignment1(a).c
+  - assignment1(a).c
