@@ -7,5 +7,5 @@ This is my GitHub Repository of PPS Self Learning Activity. This repository cont
   - Name     : Kunal Patil
   - Roll No. : 14
   - Div.     : F
-  -Branch.   : CSE(Data Science)
-  -Githun link: 
+  - Branch.   : CSE(Data Science)
+  - Githun link: 
