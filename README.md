@@ -9,3 +9,6 @@ This is my GitHub Repository of PPS Self Learning Activity. This repository cont
   - Div.     : F
   - Branch.   : CSE(Data Science)
   - Githun link: https://github.com/kunalpatil5769
+
+## Repository Structure
+  -assignment1(a).c
